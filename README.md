@@ -775,3 +775,7 @@ http://localhost:8000
   <sub>🇹🇷 T.C. Gençlik ve Spor Bakanlığı (GSB) • 🇫🇷 République Française Jeunesse et Sports</sub><br>
   <sub><b>GSB France-Türkiye Youth Exchange 2026</b> — <i>Açık Kaynak Kültürel Diplomasi ve Gençlik Atlası</i></sub>
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
